@@ -1,5 +1,5 @@
 ```
-sudo apt-get install twisted
+$ sudo apt-get install twisted python-zope.interface python-crypto
 ```
 
 ```
