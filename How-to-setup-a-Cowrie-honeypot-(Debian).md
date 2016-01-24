@@ -17,6 +17,7 @@ Is the information correct? [Y/n]
 $ sudo su - cowrie
 ```
 
+```
 $ git clone http://github.com/micheloosterhof/cowrie
 Cloning into 'cowrie'...
 remote: Counting objects: 2965, done.
