@@ -1,3 +1,4 @@
+```
 $ sudo adduser --disabled-password cowrie
 Adding user `cowrie' ...
 Adding new group `cowrie' (1002) ...
@@ -10,8 +11,11 @@ Work Phone []:
 Home Phone []:
 Other []:
 Is the information correct? [Y/n]
+```
 
+```
 $ sudo su - cowrie
+```
 
 $ git clone http://github.com/micheloosterhof/cowrie
 Cloning into 'cowrie'...
@@ -21,11 +25,17 @@ remote: Total 2965 (delta 1908), reused 2962 (delta 1905), pack-reused 0
 Receiving objects: 100% (2965/2965), 3.41 MiB | 2.57 MiB/s, done.
 Resolving deltas: 100% (1908/1908), done.
 Checking connectivity... done.
+```
 
+```
 $ cd cowrie
+```
 
+```
 $ cp cowrie.cfg.dist cowrie.cfg
+```
 
+```
 $ ./start.sh
 Starting cowrie in the background...
 ```
