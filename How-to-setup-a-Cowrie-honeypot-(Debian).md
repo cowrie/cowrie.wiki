@@ -1,4 +1,8 @@
 ```
+sudo apt-get install twisted
+```
+
+```
 $ sudo adduser --disabled-password cowrie
 Adding user `cowrie' ...
 Adding new group `cowrie' (1002) ...
