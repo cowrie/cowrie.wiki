@@ -14,5 +14,9 @@ Setup Variables
 - internal_path : is creation variables
 - external_path : where on the docker instance cowrie is created.
 - virtual_env : virtual environment path created on docker instance
+- repo_to_download: repository to download
+- branch_to_download: which branch to download
+- user_to_add: user that the cowrie instance will run as
+- hosts : hosts to run. (set this up in inventory)
 
 
