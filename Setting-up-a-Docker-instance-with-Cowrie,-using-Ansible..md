@@ -11,9 +11,8 @@ Edit the cowrie.yml:
 
 Setup Variables
 
-internal_path : is creation variables
-external_path : where on the docker instance cowrie is created.
-virtual_env : virtual environment path *you'll have to change some more variables to change this*
-
+- internal_path : is creation variables
+- external_path : where on the docker instance cowrie is created.
+- virtual_env : virtual environment path created on docker instance
 
 
