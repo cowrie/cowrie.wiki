@@ -1,6 +1,8 @@
 Here is an example script on how you can create a docker instance, with ansible with the Cowrie Fork of
 your choice.
 
+Use only if you understand what your doing. :)
+
 (Distro supported currently Ubuntu Trusty 14.04 for docker creation)
 
 https://github.com/davegermiquet/ansible-create-docker
