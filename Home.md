@@ -1,4 +1,4 @@
-Welcome to the Cowrie wiki!
+# Welcome to the Cowrie wiki!
 
 Homepage: http://www.micheloosterhof.com/cowrie/
 
