@@ -2,4 +2,4 @@
 
 Homepage: http://www.micheloosterhof.com/cowrie/
 
-Frequently Asked Questions[https://github.com/micheloosterhof/cowrie/wiki/Frequently-Asked-Questions]
+[Frequently Asked Questions](https://github.com/micheloosterhof/cowrie/wiki/Frequently-Asked-Questions)
