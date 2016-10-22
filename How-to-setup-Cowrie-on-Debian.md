@@ -1,5 +1,5 @@
 ```
-$ sudo apt-get install twisted python-zope.interface python-crypto
+$ sudo apt-get install python-twisted python-zope.interface python-crypto python-configparser
 ```
 
 ```
