@@ -1,5 +1,5 @@
 ```
-$ sudo apt-get install python-twisted python-zope.interface python-crypto python-configparser
+$ sudo apt-get install git virtualenv libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev
 ```
 
 ```
