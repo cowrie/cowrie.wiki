@@ -1,4 +1,4 @@
-If you want to try cowrie without spending time setting up all the software just to see what is looks like when someone is trying to connect, you can spin up a virtual server for 2 hours for free by going https://dply.co/ (Provided by Digital Ocean) and creating a new Ubuntu 16.04 server with this User-Script:
+If you want to try Cowrie without spending time setting up all the software just to see what is looks like when someone is trying to connect, you can spin up a virtual server for 2 hours for free by going https://dply.co/ (Provided by Digital Ocean) and creating a new Ubuntu 16.04 server with this User-Script:
 
 	#!/bin/bash
 
