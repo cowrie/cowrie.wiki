@@ -1,8 +1,6 @@
-Below is a github repository that will help you deploy a cowrie instance to a docker image on a chef client.
-
 Use at your discretion.
 
-Add every cookbook, and the roles in <https://github.com/davegermiquet/chef-python-application-deploy-cowrie/blob/master/roles/deployCowrie.rb>
+Add [every cookbook from the repository](https://github.com/davegermiquet/chef-python-application-deploy-cowrie/tree/master/cookbooks), and the roles in [deployCowrie.rb](https://github.com/davegermiquet/chef-python-application-deploy-cowrie/blob/master/roles/deployCowrie.rb)
 
 The deployCowrie.rb consists of the following variables:
 
