@@ -1,0 +1,37 @@
+If you want to try cowrie without spending time setting up all the software just to see what is looks like when someone is trying to connect, you can spin up a virtual server for 2 hours for free by going https://dply.co/ (Provided by Digital Ocean) and creating a new Ubuntu 16.04 server with this User-Script:
+
+	#!/bin/bash
+
+	export DEBIAN_FRONTEND=noninteractive
+	apt-get update && apt-get -y upgrade
+	apt-get -y install git python-virtualenv libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev python2.7-minimal authbind
+	adduser --disabled-password --gecos "" cowrie
+	cd ~cowrie
+	su cowrie -c "git clone http://github.com/micheloosterhof/cowrie"
+	cd cowrie
+	su cowrie -c "virtualenv cowrie-env"
+	su cowrie -c "cp cowrie.cfg.dist cowrie.cfg"
+	source cowrie-env/bin/activate
+	pip install -r requirements.txt
+	cd data
+	su cowrie -c "ssh-keygen -t dsa -b 1024 -f ssh_host_dsa_key -N \"\""
+	cd ..
+	export PYTHONPATH=/home/cowrie/cowrie
+	sed -i 's/AUTHBIND_ENABLED=no/AUTHBIND_ENABLED=yes/g' start.sh
+	sed -i 's/#listen_port = 2222/listen_port = 22/g' cowrie.cfg
+	sed -i 's/Port 22/Port 2222/g' /etc/ssh/sshd_config
+	service ssh restart
+	touch /etc/authbind/byport/22
+	chown cowrie:cowrie /etc/authbind/byport/22
+	chmod 770 /etc/authbind/byport/22
+	su cowrie -c "./start.sh cowrie-env"
+
+You need to have a private/public key-pair registered on github to use this server. Once this server is up, you can connect to it by issuing:
+
+ssh -i .ssh/_githubprivatekeyfile_ root@_serverip_ -p 2222
+
+After connecting you can watch the "attacks" pour in after some minuttes:
+
+    tail -f ~cowrie/cowrie/log/cowrie.log
+
+PS: If you are unable to connect, replace "2222" with "22", as the script sometimes uses a couple of minutes to switch the port numbers around.
