@@ -41,7 +41,8 @@ $ cp cowrie.cfg.dist cowrie.cfg
 ```
 
 ```
-$ ./start.sh
+$ cd bin/
+$ ./cowrie start
 Starting cowrie in the background...
 ```
 
