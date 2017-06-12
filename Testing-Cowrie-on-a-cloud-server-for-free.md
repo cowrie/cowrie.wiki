@@ -4,7 +4,7 @@ If you want to try Cowrie without spending time setting up all the software just
 
 	export DEBIAN_FRONTEND=noninteractive
 	apt-get update && apt-get -y upgrade
-	apt-get -y install git python-virtualenv libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev python2.7-minimal authbind
+	apt-get -y install git python-virtualenv python-pip libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev python2.7-minimal authbind
 	adduser --disabled-password --gecos "" cowrie
 	cd ~cowrie
 	su cowrie -c "git clone http://github.com/micheloosterhof/cowrie"
