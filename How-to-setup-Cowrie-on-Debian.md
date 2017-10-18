@@ -41,6 +41,14 @@ $ cp cowrie.cfg.dist cowrie.cfg
 ```
 
 ```
+$ virtualenv cowrie-env
+New python executable in ./cowrie/cowrie-env/bin/python
+Installing setuptools, pip, wheel...done.
+$ source cowrie-env/bin/activate
+(cowrie-env) $ pip install -r requirements.txt
+```
+
+```
 $ cd bin/
 $ ./cowrie start
 Starting cowrie in the background...
