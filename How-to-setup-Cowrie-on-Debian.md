@@ -45,7 +45,7 @@ $ virtualenv cowrie-env
 New python executable in ./cowrie/cowrie-env/bin/python
 Installing setuptools, pip, wheel...done.
 $ source cowrie-env/bin/activate
-(cowrie-env) $ pip install -r requirements.txt
+(cowrie-env) $ pip install --upgrade -r requirements.txt
 ```
 
 ```
