@@ -37,12 +37,12 @@ The same cowrie install can be tested with Python 3 by creating and activating a
 # Run a Twisted Trial
 Once the test system is configured, browse to the package root and run the twisted trials for the core commands and utilities:
 1. `$ cd ~/cowrie`
-2. `trial cowrie.test.test_base_commands`
-3. `trial cowrie.test.test_utils`
+2. `$ trial cowrie.test.test_base_commands`
+3. `$ trial cowrie.test.test_utils`
 
 You can use the results of the tests to confirm that the commands/utilities are functioning correctly or help debug if something is not working correctly.  It may be helpful to save the printed output to a file for review; you can do this easily by piping the output like so:
 
-`trial cowrie.test.test_base_commands &> test_base_commands.log`
+`$ trial cowrie.test.test_base_commands &> test_base_commands.log`
 
 # Travis-CI
 Pull requests will be automatically tested by [Travis-CI](https://travis-ci.org/) for Python 2.7 and the latest Python 3 compatibility.  Travis-CI will run the same unit tests in the `cowrie/test` directory.  This is helpful for verifying compatibility of the pull request.  However, contributors should rely on local unit testing and/or Travis-CI testing on the cowrie fork before the pull request.
