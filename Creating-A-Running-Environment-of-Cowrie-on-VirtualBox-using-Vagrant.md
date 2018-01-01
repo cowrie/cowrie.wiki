@@ -4,4 +4,6 @@ This git repository will create a running environment of cowrie on VirtualBox us
 
 It will in the future have all the parts of Cowrie installed on the VirtualBox.
 
+It'll install python 2.7.14 (Change if necessary in chef script)
+
 https://github.com/davegermiquet/vagrantcowriechef
