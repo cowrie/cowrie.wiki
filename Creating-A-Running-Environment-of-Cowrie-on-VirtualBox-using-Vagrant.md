@@ -12,3 +12,5 @@ Default cowrie port 2222
 Mysql Port 3306
 XMPP Admin Console 5280
 Python 2.7.14
+
+This has the firewall turned off, and you would need to harden it, mainly used for development at the moment. 
