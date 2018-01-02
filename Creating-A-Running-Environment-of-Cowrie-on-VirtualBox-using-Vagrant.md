@@ -7,3 +7,8 @@ It will in the future have all the parts of Cowrie installed on the VirtualBox.
 It'll install python 2.7.14 (Change if necessary in chef script)
 
 https://github.com/davegermiquet/vagrantcowriechef
+
+Default cowrie port 2222
+Mysql Port 3306
+XMPP Admin Console 5280
+Python 2.7.14
