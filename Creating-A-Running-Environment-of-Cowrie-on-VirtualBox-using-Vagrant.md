@@ -13,3 +13,7 @@ Mysql Port 3306
 XMPP Admin Console 5280
 Python 2.7.14
 You would need to harden it, mainly used for development at the moment. 
+
+Debian Image using ansible can be found here:
+
+https://github.com/davegermiquet/ansiblecowriedebian
