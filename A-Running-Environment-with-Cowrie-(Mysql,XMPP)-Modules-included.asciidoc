@@ -1,13 +1,14 @@
+<p/>
 This will create a running cowrie environment using XMPP and MYSQL.
 
 System information:
 
-` Default cowrie port 2222`
- `Mysql Port 3306`
- `XMPP Admin Console 5280`
- `https://<hostname>:443 `
- `username: admin@cowrie.local`
- `password: admin`
+ Default cowrie port 2222
+ Mysql Port 3306
+ XMPP Admin Console 5280`
+ https://<hostname>:443 
+ username: admin@cowrie.local
+ password: admin
 
 https://github.com/davegermiquet/ansiblecowriedebian
 
