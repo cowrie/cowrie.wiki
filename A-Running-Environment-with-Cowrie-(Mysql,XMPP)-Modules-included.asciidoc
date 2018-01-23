@@ -1,4 +1,4 @@
-<p/>
+
 This will create a running cowrie environment using XMPP and MYSQL.
 
 System information:
