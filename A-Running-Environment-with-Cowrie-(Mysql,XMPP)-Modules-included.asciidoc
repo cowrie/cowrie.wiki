@@ -16,9 +16,3 @@ System Requirements: Virtualbox and vagrant
 
 type vagrant up
 and let it do its thing.
-
-For a Centos VERSION Please see below:
-
-(Does not include XMPP functional)
-
-https://github.com/davegermiquet/vagrantcowriechef
