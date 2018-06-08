@@ -1,5 +1,5 @@
 ```
-$ sudo apt-get install git virtualenv libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev
+$ sudo apt-get install git libmpfr-dev libssl-dev libmpc-dev libffi-dev build-essential libpython-dev python-virtualenv
 ```
 
 ```
