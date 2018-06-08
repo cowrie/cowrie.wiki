@@ -48,6 +48,8 @@ $ source cowrie-env/bin/activate
 ```
 cd etc/
 ssh-keygen -t dsa -b 1024 -f ssh_host_dsa_key
+ssh-keygen -t rsa -b 1024 -f ssh_host_rsa_key
+chown cowrie:cowrie ./*
 cd -
 ```
 ```
