@@ -34,9 +34,6 @@ Checking connectivity... done.
 
 ```
 $ cd cowrie
-```
-
-```
 $ cp cowrie.cfg.dist cowrie.cfg
 ```
 
