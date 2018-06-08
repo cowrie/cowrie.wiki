@@ -49,6 +49,11 @@ $ source cowrie-env/bin/activate
 ```
 
 ```
+cd etc/
+ssh-keygen -t dsa -b 1024 -f ssh_host_dsa_key
+cd -
+```
+```
 $ cd bin/
 $ ./cowrie start
 Starting cowrie in the background...
